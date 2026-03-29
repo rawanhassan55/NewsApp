@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp"
+    android:id="@+id/newsRoot"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.news_details.NewDetailsFragment">
+
+   <androidx.appcompat.widget.Toolbar
+       app:layout_constraintTop_toTopOf="parent"
+       android:id="@+id/toolbar"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintStart_toStartOf="parent"
+       android:layout_width="0dp"
+       android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+       android:layout_height="?attr/actionBarSize">
+   </androidx.appcompat.widget.Toolbar>
+
+    <!-- title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Bathing in Cleopatra's desert pool"
+        android:textColor="#222222"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="4dp"
+            app:layout_constraintTop_toBottomOf="@id/tvTitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:text="Nov 14, 2025 - 12:23 AM"
+            android:textColor="#666666"
+            android:textSize="14sp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginTop="8dp"
+            app:drawableStartCompat="@drawable/ic_date" />
+
+
+
+
+    <!-- image -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/headerCard"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tvDate"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        app:cardBackgroundColor="@android:color/white"
+       >
+
+        <ImageView
+            android:id="@+id/headerImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/slider_image_bg"
+            android:contentDescription="@string/article_image"
+             />
+    </androidx.cardview.widget.CardView>
+
+
+    <!-- description -->
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="There's no getting around the fact that Egypt is an arid destination..."
+        android:textColor="#666666"
+        android:textSize="15sp"
+        android:lineSpacingExtra="4dp"
+        app:layout_constraintTop_toBottomOf="@id/headerCard"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingBottom="16dp" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

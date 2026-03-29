@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.News_App" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- الخلفية -->
+        <item name="android:windowBackground">@color/white</item>
+
+
+        <!-- لتعطيل ActionBar الافتراضي -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.News_App" parent="Base.Theme.News_App" />
+</resources>
