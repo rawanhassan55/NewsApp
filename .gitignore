@@ -27,3 +27,6 @@ Thumbs.db
 
 # Secrets
 secrets.properties
+
+# Firebase / API keys
+app/google-services.json
